@@ -46,6 +46,22 @@ https://www.example.com
 https://www.youtube.com/watch?v=example
 ```
 
+## Usage
+
+### Add Sources to New Notebook
+```bash
+python add_sources.py
+```
+
+### Delete All Notebooks (Use with caution!)
+```bash
+python delete_all_notebooks.py
+```
+
+## Example Flow & Logs
+<img width="1035" height="214" alt="example_flow" src="https://github.com/user-attachments/assets/54e36c70-d3a5-4912-bd17-132969e24b8f" />
+
+
 ## Configuration
 
 ### Environment Variables (Optional)
@@ -59,17 +75,6 @@ export SOURCE_CAP="50"
 ### Chrome Profile Setup
 The tool uses Chrome profiles to maintain authentication. Make sure you're logged into NotebookLM in your specified Chrome profile.
 
-## Usage
-
-### Add Sources to New Notebook
-```bash
-python add_sources.py
-```
-
-### Delete All Notebooks (Use with caution!)
-```bash
-python delete_all_notebooks.py
-```
 
 ## File Structure
 
